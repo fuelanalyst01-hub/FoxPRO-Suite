@@ -1,0 +1,2 @@
+{% extends 'base.html' %}
+{% block content %}<h2>Backup Jobs</h2><table class="table"><tr><th>Path</th><th>Status</th></tr>{% for obj in object_list %}<tr><td>{{ obj.backup_path }}</td><td>{{ obj.status }}</td></tr>{% endfor %}</table>{% endblock %}

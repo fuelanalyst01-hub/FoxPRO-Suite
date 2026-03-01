@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block content %}<h2>Attendance</h2><a class="btn btn-primary" href="/attendance/check-in/">Check In</a>
+<table class="table mt-3"><tr><th>In</th><th>Out</th><th>Status</th></tr>{% for obj in object_list %}<tr><td>{{ obj.check_in_time_utc }}</td><td>{{ obj.check_out_time_utc|default:'-' }}</td><td>{{ obj.status }}</td></tr>{% endfor %}</table>
+{% endblock %}
