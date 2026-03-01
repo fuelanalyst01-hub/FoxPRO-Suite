@@ -1,0 +1,2 @@
+{% extends 'base.html' %}
+{% block content %}<h2>System Health</h2><table class="table"><tr><th>Time</th><th>DB</th><th>Error Rate</th></tr>{% for obj in object_list %}<tr><td>{{ obj.created_at }}</td><td>{{ obj.db_ok }}</td><td>{{ obj.error_rate }}</td></tr>{% endfor %}</table>{% endblock %}
