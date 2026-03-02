@@ -1,0 +1,205 @@
+:root {
+  --brand-900: #0f172a;
+  --brand-800: #1e293b;
+  --brand-700: #334155;
+  --brand-600: #475569;
+  --brand-500: #64748b;
+  --accent-500: #6366f1;
+  --accent-400: #818cf8;
+  --accent-100: #e0e7ff;
+  --surface-0: #f8fafc;
+  --surface-1: #ffffff;
+  --surface-2: #f1f5f9;
+  --success-500: #10b981;
+  --danger-500: #ef4444;
+  --warning-500: #f59e0b;
+  --radius: 14px;
+  --shadow-sm: 0 2px 10px rgba(2, 6, 23, 0.08);
+  --shadow-md: 0 12px 30px rgba(2, 6, 23, 0.12);
+}
+
+html, body {
+  background: radial-gradient(circle at top right, #eef2ff 0%, #f8fafc 45%, #f8fafc 100%) fixed;
+}
+
+body {
+  color: var(--brand-800);
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+#header {
+  background: linear-gradient(130deg, var(--brand-900), var(--brand-700));
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-sm);
+}
+
+#site-name a {
+  color: #fff !important;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+#user-tools,
+#user-tools a,
+#logout-form button {
+  color: #e2e8f0 !important;
+  border-color: rgba(226, 232, 240, 0.35) !important;
+}
+
+div.breadcrumbs {
+  background: transparent;
+  color: var(--brand-600);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+div.breadcrumbs a {
+  color: var(--accent-500);
+}
+
+#content {
+  padding-top: 28px;
+}
+
+.module,
+.inline-group,
+.dashboard .module table,
+#content-main .module,
+#content-related .module,
+.change-form .module,
+.submit-row {
+  background: var(--surface-1);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.module h2,
+.module caption,
+.inline-group h2 {
+  background: linear-gradient(135deg, var(--accent-500), var(--accent-400));
+  color: #fff;
+  border-radius: var(--radius) var(--radius) 0 0;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+#content-related {
+  background: transparent;
+}
+
+a:link,
+a:visited {
+  color: var(--accent-500);
+}
+
+a:hover,
+a:focus {
+  color: #4338ca;
+}
+
+.button,
+input[type=submit],
+input[type=button],
+.submit-row input,
+a.button {
+  border-radius: 10px;
+  padding: 9px 14px;
+  border: 0;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.button.default,
+input[type=submit].default,
+.submit-row input.default {
+  background: linear-gradient(135deg, var(--accent-500), var(--accent-400));
+}
+
+.button.default:hover,
+input[type=submit].default:hover,
+.submit-row input.default:hover {
+  filter: brightness(1.05);
+}
+
+.button,
+input[type=submit],
+input[type=button],
+a.button {
+  background: var(--brand-700);
+}
+
+.delete-confirmation form input[type="submit"] {
+  background: var(--danger-500);
+}
+
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead th {
+  background: var(--surface-2);
+  color: var(--brand-600);
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #fbfdff;
+}
+
+tr:hover td,
+.results tbody tr:hover {
+  background: var(--accent-100) !important;
+}
+
+input:not([type]),
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=url],
+input[type=number],
+input[type=tel],
+textarea,
+select,
+.vTextField {
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  padding: 8px 10px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.vTextField:focus {
+  border-color: var(--accent-500) !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+  outline: 0;
+}
+
+.messagelist li.success {
+  border-left: 4px solid var(--success-500);
+}
+
+.messagelist li.warning {
+  border-left: 4px solid var(--warning-500);
+}
+
+.messagelist li.error,
+.errornote {
+  border-left: 4px solid var(--danger-500);
+}
+
+@media (max-width: 1024px) {
+  #content {
+    padding: 16px;
+  }
+
+  #header {
+    padding: 10px 16px;
+  }
+
+  div.breadcrumbs {
+    padding: 10px 16px;
+  }
+}
